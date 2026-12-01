@@ -91,15 +91,15 @@ export function WelcomeSplash() {
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-cyan-400 shadow-[0_0_10px_#22d3ee]" />
           </div>
 
-          {/* Center Glowing Logo Sphere */}
+          {/* Center Glowing Intro Sphere */}
           <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full p-[2px] bg-gradient-to-tr from-cyan-500 via-indigo-500 to-violet-500 shadow-[0_0_35px_rgba(99,102,241,0.5)]">
-            <div className="w-full h-full rounded-full bg-slate-950/90 backdrop-blur-sm flex items-center justify-center p-3.5 group">
+            <div className="w-full h-full rounded-full overflow-hidden bg-slate-950/90 backdrop-blur-sm flex items-center justify-center group">
               <Image
-                src="/polyskill-logo.png"
-                alt="PolySkill Logo"
-                width={56}
-                height={56}
-                className="w-full h-full object-contain transition-all duration-300 group-hover:scale-110 drop-shadow-[0_0_15px_rgba(34,211,238,0.7)]"
+                src="/itachi-uchiha-intro.png"
+                alt="PolySkill Intro"
+                width={112}
+                height={112}
+                className="w-full h-full object-cover transition-all duration-300 group-hover:scale-110"
                 priority
               />
             </div>
