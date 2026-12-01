@@ -95,7 +95,7 @@ export function WelcomeSplash() {
           <div className="relative w-24 h-24 sm:w-28 sm:h-28 rounded-full p-[2px] bg-gradient-to-tr from-cyan-500 via-indigo-500 to-violet-500 shadow-[0_0_35px_rgba(99,102,241,0.5)]">
             <div className="w-full h-full rounded-full overflow-hidden bg-slate-950/90 backdrop-blur-sm flex items-center justify-center group">
               <Image
-                src="/itachi-uchiha-intro.png"
+                src="/PolySkill_Logo.png"
                 alt="PolySkill Intro"
                 width={112}
                 height={112}
